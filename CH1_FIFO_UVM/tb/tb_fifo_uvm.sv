@@ -121,7 +121,7 @@ class fifo_sequence_random extends uvm_sequence #(fifo_seq_item);
 
     // task 'body'
     virtual task body();
-        repeat(10) begin
+        repeat(100000) begin
             u_item = fifo_seq_item::type_id::create("ITEM");
             start_item(u_item);
              if(!u_item.randomize()) begin
